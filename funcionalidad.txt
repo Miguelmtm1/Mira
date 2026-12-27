@@ -1,0 +1,1 @@
+Este archivo contiene una nueva funcionalidad desarrollada en una rama independiente.
